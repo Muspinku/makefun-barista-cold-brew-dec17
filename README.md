@@ -1,8 +1,8 @@
 # 87g + 435g (1:5), 16h Fridge, 0.2g Salt Secret: Cold Brew Concentrate, Dilute 1:2
 
-![Python](https://img.shields.io/badge/python-3.13-blue)
-![Entry](https://img.shields.io/badge/entry-179%2F180%20chars-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
+[![rank](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/Muspinku/makefun-barista-cold-brew-dec17/rank.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/Muspinku/makefun-barista-cold-brew-dec17/reward.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
 
 Entry for the make.fun bounty "The 3-Minute Barista Cold Brew Concentrate
 Formula": one home cold brew concentrate recipe of at most 180 characters,
